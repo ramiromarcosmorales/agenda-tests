@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://xray.cloud.getxray.app/api/v2'</initValue>
+      <name>XRAY_BASE</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZW5hbnQiOiJkZGMwNTVhNy03MTBkLTNmMTItOWYxZS1iYThkMjUyODhkNDEiLCJhY2NvdW50SWQiOiI3MTIwMjA6YTAxNThhOWYtMzU1MC00MjNiLTlmNmItNjQwZThiOWNkMjFhIiwiaXNYZWEiOmZhbHNlLCJpYXQiOjE3NjA3NDU3NDAsImV4cCI6MTc2MDgzMjE0MCwiYXVkIjoiQUI4QjQxQjM3RjY4NDBCMjk4MzZGRjAxREE3NDRGNTQiLCJpc3MiOiJjb20ueHBhbmRpdC5wbHVnaW5zLnhyYXkiLCJzdWIiOiJBQjhCNDFCMzdGNjg0MEIyOTgzNkZGMDFEQTc0NEY1NCJ9.gnrdaUmLVPrBNuL64fHsqb4Dp-yoBnfs0Bj2OlYCJAg'</initValue>
+      <name>XRAY_TOKEN</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'CLU'</initValue>
+      <name>PROJECT_KEY</name>
+      <protected>false</protected>
+      <valueType>STRING</valueType>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>
